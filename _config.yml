@@ -80,7 +80,9 @@ localization:
     hu:
       name: Magyar
     id:
-      name: Indonesia
+      name: Bahasa Indonesia
+    su:
+      name: Basa Sunda
     is:
       name: Íslenska
     it:
