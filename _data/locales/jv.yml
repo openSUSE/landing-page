@@ -1,10 +1,10 @@
-homepage_page_end_of_10_cta: 'Gawe windows 10 pc sue mu cepet lan aman meneh'
+homepage_page_end_of_10_cta: 'Gawe PC Windows 10 lawasmu cepet lan aman maneh!'
 homepage_page_description: 'openSUSE nggawe sistem operasi Linux open source, sumadiya
   gratis ing maneka warna pilihan.'
 homepage_intro_title: 'Ngrangkul bunglon'
 homepage_intro_subtitle: 'openSUSE nggawe sistem operasi Linux open source kanggo
-  desktop, server lan wadhah.'
-homepage_screenshot_alttext: 'openSUSE destop'
+  desktop, server lan kontainer.'
+homepage_screenshot_alttext: 'openSUSE desktop'
 homepage_proposition_installer_title: 'Lungguh santai wae,ben teknisi awakdewe sek
   ngrampungke tugas e'
 homepage_proposition_installer_subtitle: 'Sinau wiki lan forum sek tenanan sakjane
@@ -13,7 +13,7 @@ homepage_proposition_installer_alttext: 'Pemasang'
 homepage_proposition_no_strings_title: 'Gratis di ngge, ora nganggo syarat opo-opo'
 homepage_proposition_no_strings_subtitle: 'Dadi duwe sampeyan tanpa upsell, iklan,
   utawa akun wajib.'
-homepage_proposition_no_strings_alttext: 'Wong seng santai'
+homepage_proposition_no_strings_alttext: 'Wong sing santai'
 homepage_proposition_flavors_title: 'tersedia ing piran-pirang tema seng bedo'
 homepage_proposition_flavors_subtitle: 'Rilis bergulir? Distro sing ora iso diganti?
   kita wes nyediake kabeh sing kowe butuhke'
@@ -26,19 +26,19 @@ homepage_proposition_community_events_title: 'Acara komunitas internasional ruti
 homepage_proposition_community_events_subtitle: 'Bagekake kabungahan openSUSE karo
   pangguna liyane ing <a href="https://events.opensuse.org/">pertemuan awakdewe</a>'
 homepage_proposition_community_events_alttext: 'komunitas'
-homepage_proposition_industry_backed_title: 'didukung industri lan di dukung komunitas'
+homepage_proposition_industry_backed_title: 'didukung industri lan didukung komunitas'
 homepage_proposition_industry_backed_subtitle: 'Kita bakal tetep ana, matur nuwun
   marang <a href="https://en.opensuse.org/Sponsors">para sponsor kita </a>lan komunitas.'
 homepage_proposition_industry_backed_alttext: 'gedung kantor'
-homepage_options_title: 'opsi instalasi'
+homepage_options_title: 'Pilihan pemasang'
 homepage_options_desktop_environments: 'KDE, GNOME lan XFCE'
-homepage_options_desktop_and_server: 'konfigurasi dekstop lan server'
+homepage_options_desktop_and_server: 'Konfigurasi desktop lan server'
 homepage_options_full_disk_encryption: 'enkripsi full disk'
 homepage_options_btrfs_snapshots: 'Btrfs karo snapshot'
 homepage_options_lvm: 'Partisi LVM'
 homepage_options_secure_boot: 'Boot aman'
 homepage_flavors_title: 'Temokna macam-macam rasa'
-homepage_flavors_tumbleweed_description: 'distro seng rilis bergulir'
+homepage_flavors_tumbleweed_description: 'distro sing rilis bergulir'
 homepage_flavors_slowroll_description: 'Rilis tahapan sing luwih alon'
 homepage_flavors_leap_description: 'distro rilis stabil'
 homepage_flavors_microos_description: 'Distro release rolling sing ora bisa diganti
@@ -55,8 +55,8 @@ homepage_flavors_specialized: 'rasa khusus'
 homepage_flavors_fineprint: 'Nggoleki desktop GNOME rolling release sing ora iso di
   ganti? Coba delengen <a href="https://aeondesktop.github.io/" target="_blank">proyek
   Aeon.</a>'
-topnav_news: 'Anyar'
-topnav_desktop_os: 'OS Dekstop'
+topnav_news: 'Pawarta'
+topnav_desktop_os: 'OS Desktop'
 topnav_server_os: 'OS Server'
 footer_opensuse_contributors: 'Kontribusi openSUSE'
 footer_imprint: 'jejak'
